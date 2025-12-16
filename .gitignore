@@ -1,0 +1,54 @@
+# Ignore all contents of the data folder, but keep the folder itself
+data/*
+!data/.gitkeep
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+*.env
+!env.template
+
+# Model files (large binary files) - tracked by Git LFS
+models/*.h5
+models/*.joblib
+!models/.gitkeep
+
+# Model files in src directory - .pkl files tracked by Git LFS
+src/models/*.h5
+src/models/*.joblib
+
+# Coverage reports
+htmlcov/
+.coverage
+coverage.xml
+*.cover
+.pytest_cache/
+
+# Large data files (keep structure, ignore content)
+data/*.csv
+data/**/*.csv
+!data/.gitkeep
+!data/feature_importance_scores.csv
